@@ -106,3 +106,13 @@ Going to a MiiBuyy will allow you to buy items if you have enough money (which w
 * Help - Print all available commands to you
 * Stats - Print out your stats
 * Quit - Quit the game
+---
+## Buildings present in the game
+### MiiRecoverii
+* Come here to recover your health after a fight, or to upgrade your full health after levelling up
+---
+### MiiBuyy
+* Come here to buy new items, but make sure you have some money first
+---
+### MiiDestroyy
+* Come here to grind enemies and gain money and XP
