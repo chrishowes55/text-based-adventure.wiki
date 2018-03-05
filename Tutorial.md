@@ -85,7 +85,8 @@ Choose an item to buy!
 Which would you like to buy? (Type 0 for none)1
 You cannot buy this
 ```
-Going to a MiiBuyy will allow you to buy items if you have enough money (which we did not, as we did not kill Billy)
+Going to a MiiBuyy will allow you to buy items if you have enough money (which we do not, as we did not kill Billy) 
+
 ---
 ## Commands that you can use in the game:
 ### Combat Commands
